@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "israel-nutrition": {
+      "command": "npx",
+      "args": [
+        "israel-nutrition-mcp"
+      ]
+    }
+  }
+}
